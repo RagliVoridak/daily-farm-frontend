@@ -1,0 +1,35 @@
+.form-wrapper {
+    max-width: 360px;
+    margin: 10px auto;
+    padding: 10px 30px;
+    border-radius: 10px;
+    background-color: #62a137;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.form-wrapper input {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 20px auto;
+    padding: 10px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+}
+
+.form-wrapper button {
+    padding: 10px 30px;
+    font-size: 16px;
+    background-color: #C3BB1DFF;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.form-wrapper h2 {
+    margin-bottom: 30px;
+    color: white;
+}

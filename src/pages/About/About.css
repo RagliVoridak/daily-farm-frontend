@@ -1,0 +1,11 @@
+.about-container {
+    max-width: 800px;
+    background-color: #ffffff;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.about-container h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}

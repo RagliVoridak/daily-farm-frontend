@@ -1,0 +1,57 @@
+input[type="checkbox"].toggleCheckbox {
+    display: none !important;
+}
+
+.toggleContainer {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 300px;
+    border-radius: 5px;
+    background: #676767;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    margin: 0 auto 30px auto;
+}
+
+.toggleContainer::before {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    left: 0%;
+    background: #c3bb1d;
+    border-radius: 3px;
+    transition: all 0.5s;
+}
+
+.toggleContainer div {
+    padding: 6px;
+    text-align: center;
+    z-index: 1;
+}
+
+.toggleCheckbox:checked + .toggleContainer::before {
+    left: 50%;
+}
+
+.toggleCheckbox:checked + .toggleContainer div:first-child {
+    color: #7e7e7e;
+    transition: color 0.5s;
+}
+
+.toggleCheckbox:checked + .toggleContainer div:last-child {
+    color: #ffffff;
+    transition: color 0.5s;
+}
+
+.toggleCheckbox + .toggleContainer div:first-child {
+    color: #ffffff;
+    transition: color 0.5s;
+}
+
+.toggleCheckbox + .toggleContainer div:last-child {
+    color: #7e7e7e;
+    transition: color 0.5s;
+}

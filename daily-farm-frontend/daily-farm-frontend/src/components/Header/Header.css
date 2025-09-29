@@ -1,0 +1,49 @@
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #1E9BEE;
+    padding: 20px 40px;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    border-radius: 50%;
+}
+
+.logo-text {
+    width: 130px;
+    height: 25px;
+    margin-right: 10px;
+}
+
+.nav {
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+.nav a:hover {
+    text-decoration: underline;  /* Можно оставить лёгкое подчёркивание при наведении */
+    color: #f0f0f0;              /* Немного светлее при наведении */
+}
